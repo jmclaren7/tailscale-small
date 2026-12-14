@@ -54,6 +54,7 @@ webclient           # web client UI (requires serve)
 cachenetmap         # cache the netmap on disk between runs (~64 KB / ~16 KB)
 captiveportal       # captive portal detection
 cliconndiag         # CLI connection error diagnostics (~0 KB / ~5 KB)
+exitnodehealth      # health warning when the exit node in use stops responding (requires health)
 health              # health warnings in `tailscale status` (~128 KB / ~28 KB)
 hujsonconf          # `tailscaled --config` file support
 identityfederation  # auth keys via workload identity federation

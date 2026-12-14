@@ -44,11 +44,13 @@ Notes:
 
 `--small` and `--smallaio` start from Tailscale's minimal build (`featuretags --min`) and add back `SMALL_FEATURES` from `build_custom.sh`:
 
-- `osrouter`, `iptables` (nftables support is always built in), `dns`, `portmapper`, `listenrawdisco`
+- `osrouter`, `iptables` (nftables support is always built in), `dns`
+- `nattraversal`, `portmapper`, `listenrawdisco` (direct connections between peers instead of relaying through DERP)
 - `useroutes`, `advertiseroutes`, `useexitnode`, `advertiseexitnode` (subnet routers and exit nodes)
 - `unixsocketidentity`
 - `ipnbus`: required for `tailscale up` to apply settings and print the login URL
 - `bakedroots`: Let's Encrypt root certificates as a fallback when the device has no CA bundle
+- `dnsresolvecache`: remembers the control server's addresses, so the device can still log in after booting with broken DNS
 
 Everything else is left out on purpose. [omitted-features.txt](omitted-features.txt) lists each omitted feature with a short reason and approximate size.
 
